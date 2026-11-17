@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-11-14",
+  "audited_at": "2026-11-17",
   "providers": [
     {
       "id": "2d06tu",
@@ -11,10 +11,8 @@
       "status": "ok",
       "models": [
         "google/gemma-4-31b-it",
-        "meta/llama-3.2-90b-vision-instruct",
         "nvidia/ising-calibration-1.5-31b",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-        "nvidia/nemotron-3-super-120b-a12b",
         "nvidia/nemotron-3-ultra-550b-a55b",
         "openai/gpt-oss-20b"
       ]
@@ -326,6 +324,7 @@
         "voxtral-mini-tts-2603",
         "voxtral-mini-tts-3",
         "voxtral-mini-tts-3-0",
+        "voxtral-mini-tts-3-1",
         "voxtral-mini-tts-latest",
         "voxtral-small-2507",
         "voxtral-small-latest",

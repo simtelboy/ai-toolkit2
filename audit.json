@@ -1,23 +1,18 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-14",
-  "generatedAt": "2026-11-14T02:39:29.672Z",
-  "totalModels": 117,
+  "date": "2026-11-17",
+  "generatedAt": "2026-11-17T04:44:43.355Z",
+  "totalModels": 116,
   "providers": [
     {
       "id": "nvidia",
       "status": "ok",
-      "count": 7,
+      "count": 5,
       "error": null,
       "models": [
         {
           "id": "google/gemma-4-31b-it",
           "displayName": "google/gemma-4-31b-it",
-          "contextWindow": null
-        },
-        {
-          "id": "meta/llama-3.2-90b-vision-instruct",
-          "displayName": "meta/llama-3.2-90b-vision-instruct",
           "contextWindow": null
         },
         {
@@ -28,11 +23,6 @@
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "displayName": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-          "contextWindow": null
-        },
-        {
-          "id": "nvidia/nemotron-3-super-120b-a12b",
-          "displayName": "nvidia/nemotron-3-super-120b-a12b",
           "contextWindow": null
         },
         {
@@ -253,7 +243,7 @@
       "id": "volcengine",
       "status": "error",
       "count": 7,
-      "error": "volcengine list models returned 54 entries but none matched the free whitelist",
+      "error": "volcengine list models returned 55 entries but none matched the free whitelist",
       "models": [
         {
           "id": "doubao-lite-1.6-flash-20250415",
@@ -334,7 +324,7 @@
       "id": "huggingface",
       "status": "error",
       "count": 2,
-      "error": "huggingface list models returned 133 entries but none had a free backend",
+      "error": "huggingface list models returned 163 entries but none had a free backend",
       "models": [
         {
           "id": "prism-ml/Ternary-Bonsai-27B-AWQ-4bit",
@@ -445,7 +435,7 @@
     {
       "id": "mistral",
       "status": "ok",
-      "count": 50,
+      "count": 51,
       "error": null,
       "models": [
         {
@@ -674,6 +664,11 @@
           "contextWindow": null
         },
         {
+          "id": "voxtral-mini-tts-3-1",
+          "displayName": "voxtral-mini-tts-3-1",
+          "contextWindow": null
+        },
+        {
           "id": "voxtral-mini-tts-latest",
           "displayName": "voxtral-mini-tts-latest",
           "contextWindow": null
@@ -709,15 +704,11 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-11",
+    "comparedWith": "2026-11-14",
     "added": [
       {
         "provider": "nvidia",
         "id": "google/gemma-4-31b-it"
-      },
-      {
-        "provider": "nvidia",
-        "id": "meta/llama-3.2-90b-vision-instruct"
       },
       {
         "provider": "nvidia",
@@ -726,10 +717,6 @@
       {
         "provider": "nvidia",
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-      },
-      {
-        "provider": "nvidia",
-        "id": "nvidia/nemotron-3-super-120b-a12b"
       },
       {
         "provider": "nvidia",
@@ -1118,6 +1105,10 @@
       {
         "provider": "mistral",
         "id": "voxtral-mini-tts-3-0"
+      },
+      {
+        "provider": "mistral",
+        "id": "voxtral-mini-tts-3-1"
       },
       {
         "provider": "mistral",
