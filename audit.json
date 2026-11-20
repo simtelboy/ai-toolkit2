@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-17",
-  "generatedAt": "2026-11-17T04:44:43.355Z",
-  "totalModels": 116,
+  "date": "2026-11-20",
+  "generatedAt": "2026-11-20T03:41:54.852Z",
+  "totalModels": 107,
   "providers": [
     {
       "id": "nvidia",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": null,
       "models": [
         {
@@ -28,11 +28,6 @@
         {
           "id": "nvidia/nemotron-3-ultra-550b-a55b",
           "displayName": "nvidia/nemotron-3-ultra-550b-a55b",
-          "contextWindow": null
-        },
-        {
-          "id": "openai/gpt-oss-20b",
-          "displayName": "openai/gpt-oss-20b",
           "contextWindow": null
         }
       ]
@@ -126,18 +121,13 @@
     {
       "id": "openrouter",
       "status": "ok",
-      "count": 15,
+      "count": 13,
       "error": null,
       "models": [
         {
           "id": "baidu/ernie-5.5-flash-preview:free",
           "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
           "contextWindow": 1024000
-        },
-        {
-          "id": "cohere/north-mini-code:free",
-          "displayName": "Cohere: North Mini Code (free)",
-          "contextWindow": 256000
         },
         {
           "id": "dots-studio/dots-3-note-preview:free",
@@ -198,11 +188,6 @@
           "id": "recursive/flint-v1.0:free",
           "displayName": "Recursive: Flint (free)",
           "contextWindow": 262144
-        },
-        {
-          "id": "thinkingmachines/inkling-2-small:free",
-          "displayName": "Thinking Machines: Inkling 2 Small (free)",
-          "contextWindow": 1048576
         }
       ]
     },
@@ -322,26 +307,21 @@
     },
     {
       "id": "huggingface",
-      "status": "error",
-      "count": 2,
-      "error": "huggingface list models returned 163 entries but none had a free backend",
+      "status": "ok",
+      "count": 1,
+      "error": null,
       "models": [
         {
-          "id": "prism-ml/Ternary-Bonsai-27B-AWQ-4bit",
-          "displayName": "prism-ml/Ternary-Bonsai-27B-AWQ-4bit",
-          "contextWindow": 262144
-        },
-        {
-          "id": "prism-ml/Ternary-Bonsai-27B-gguf",
-          "displayName": "prism-ml/Ternary-Bonsai-27B-gguf",
-          "contextWindow": 262144
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "displayName": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "contextWindow": 1048576
         }
       ]
     },
     {
       "id": "sensenova",
       "status": "ok",
-      "count": 7,
+      "count": 6,
       "error": null,
       "models": [
         {
@@ -352,11 +332,6 @@
         {
           "id": "deepseek-v4-flash",
           "displayName": "deepseek-v4-flash",
-          "contextWindow": null
-        },
-        {
-          "id": "glm-5.2",
-          "displayName": "glm-5.2",
           "contextWindow": null
         },
         {
@@ -402,7 +377,7 @@
     {
       "id": "sambanova",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": null,
       "models": [
         {
@@ -421,11 +396,6 @@
           "contextWindow": null
         },
         {
-          "id": "Meta-Llama-3.3-70B-Instruct",
-          "displayName": "Meta-Llama-3.3-70B-Instruct",
-          "contextWindow": null
-        },
-        {
           "id": "MiniMax-M3.1-Flash",
           "displayName": "MiniMax-M3.1-Flash",
           "contextWindow": null
@@ -435,7 +405,7 @@
     {
       "id": "mistral",
       "status": "ok",
-      "count": 51,
+      "count": 48,
       "error": null,
       "models": [
         {
@@ -451,16 +421,6 @@
         {
           "id": "codestral-latest",
           "displayName": "codestral-latest",
-          "contextWindow": null
-        },
-        {
-          "id": "labs-leanstral-1-5",
-          "displayName": "labs-leanstral-1-5",
-          "contextWindow": null
-        },
-        {
-          "id": "labs-leanstral-1-5-1",
-          "displayName": "labs-leanstral-1-5-1",
           "contextWindow": null
         },
         {
@@ -664,11 +624,6 @@
           "contextWindow": null
         },
         {
-          "id": "voxtral-mini-tts-3-1",
-          "displayName": "voxtral-mini-tts-3-1",
-          "contextWindow": null
-        },
-        {
           "id": "voxtral-mini-tts-latest",
           "displayName": "voxtral-mini-tts-latest",
           "contextWindow": null
@@ -704,7 +659,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-14",
+    "comparedWith": "2026-11-17",
     "added": [
       {
         "provider": "nvidia",
@@ -721,10 +676,6 @@
       {
         "provider": "nvidia",
         "id": "nvidia/nemotron-3-ultra-550b-a55b"
-      },
-      {
-        "provider": "nvidia",
-        "id": "openai/gpt-oss-20b"
       },
       {
         "provider": "groq",
@@ -788,10 +739,6 @@
       },
       {
         "provider": "openrouter",
-        "id": "cohere/north-mini-code:free"
-      },
-      {
-        "provider": "openrouter",
         "id": "dots-studio/dots-3-note-preview:free"
       },
       {
@@ -839,10 +786,6 @@
         "id": "recursive/flint-v1.0:free"
       },
       {
-        "provider": "openrouter",
-        "id": "thinkingmachines/inkling-2-small:free"
-      },
-      {
         "provider": "siliconflow",
         "id": "Qwen/Qwen2.5-7B-Instruct"
       },
@@ -871,16 +814,16 @@
         "id": "glm-4.7-flash"
       },
       {
+        "provider": "huggingface",
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      },
+      {
         "provider": "sensenova",
         "id": "deepseek-flash"
       },
       {
         "provider": "sensenova",
         "id": "deepseek-v4-flash"
-      },
-      {
-        "provider": "sensenova",
-        "id": "glm-5.2"
       },
       {
         "provider": "sensenova",
@@ -920,10 +863,6 @@
       },
       {
         "provider": "sambanova",
-        "id": "Meta-Llama-3.3-70B-Instruct"
-      },
-      {
-        "provider": "sambanova",
         "id": "MiniMax-M3.1-Flash"
       },
       {
@@ -937,14 +876,6 @@
       {
         "provider": "mistral",
         "id": "codestral-latest"
-      },
-      {
-        "provider": "mistral",
-        "id": "labs-leanstral-1-5"
-      },
-      {
-        "provider": "mistral",
-        "id": "labs-leanstral-1-5-1"
       },
       {
         "provider": "mistral",
@@ -1105,10 +1036,6 @@
       {
         "provider": "mistral",
         "id": "voxtral-mini-tts-3-0"
-      },
-      {
-        "provider": "mistral",
-        "id": "voxtral-mini-tts-3-1"
       },
       {
         "provider": "mistral",

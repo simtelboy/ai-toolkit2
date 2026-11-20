@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-11-17",
+  "audited_at": "2026-11-20",
   "providers": [
     {
       "id": "2d06tu",
@@ -13,8 +13,7 @@
         "google/gemma-4-31b-it",
         "nvidia/ising-calibration-1.5-31b",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-        "nvidia/nemotron-3-ultra-550b-a55b",
-        "openai/gpt-oss-20b"
+        "nvidia/nemotron-3-ultra-550b-a55b"
       ]
     },
     {
@@ -79,10 +78,6 @@
           "context_window": 1024000
         },
         {
-          "name": "cohere/north-mini-code:free",
-          "context_window": 256000
-        },
-        {
           "name": "dots-studio/dots-3-note-preview:free",
           "context_window": 512000
         },
@@ -129,10 +124,6 @@
         {
           "name": "recursive/flint-v1.0:free",
           "context_window": 262144
-        },
-        {
-          "name": "thinkingmachines/inkling-2-small:free",
-          "context_window": 1048576
         }
       ]
     },
@@ -215,15 +206,11 @@
       "base_url": "https://router.huggingface.co/v1",
       "api_type": "openai",
       "register_url": "https://huggingface.co/join",
-      "status": "error",
+      "status": "ok",
       "models": [
         {
-          "name": "prism-ml/Ternary-Bonsai-27B-AWQ-4bit",
-          "context_window": 262144
-        },
-        {
-          "name": "prism-ml/Ternary-Bonsai-27B-gguf",
-          "context_window": 262144
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "context_window": 1048576
         }
       ]
     },
@@ -237,7 +224,6 @@
       "models": [
         "deepseek-flash",
         "deepseek-v4-flash",
-        "glm-5.2",
         "glm-5.3",
         "kimi-k3",
         "sensenova-6.8-flash",
@@ -267,7 +253,6 @@
         "gemma-4-31B-it",
         "GLM-5.3",
         "gpt-oss-120b",
-        "Meta-Llama-3.3-70B-Instruct",
         "MiniMax-M3.1-Flash"
       ]
     },
@@ -282,8 +267,6 @@
         "codestral-2508",
         "codestral-embed",
         "codestral-latest",
-        "labs-leanstral-1-5",
-        "labs-leanstral-1-5-1",
         "magistral-medium-latest",
         "magistral-small-latest",
         "ministral-14b-2512",
@@ -324,7 +307,6 @@
         "voxtral-mini-tts-2603",
         "voxtral-mini-tts-3",
         "voxtral-mini-tts-3-0",
-        "voxtral-mini-tts-3-1",
         "voxtral-mini-tts-latest",
         "voxtral-small-2507",
         "voxtral-small-latest",
