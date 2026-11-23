@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-20",
-  "generatedAt": "2026-11-20T03:41:54.852Z",
-  "totalModels": 107,
+  "date": "2026-11-23",
+  "generatedAt": "2026-11-23T03:02:01.543Z",
+  "totalModels": 106,
   "providers": [
     {
       "id": "nvidia",
@@ -121,18 +121,13 @@
     {
       "id": "openrouter",
       "status": "ok",
-      "count": 13,
+      "count": 12,
       "error": null,
       "models": [
         {
           "id": "baidu/ernie-5.5-flash-preview:free",
           "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
           "contextWindow": 1024000
-        },
-        {
-          "id": "dots-studio/dots-3-note-preview:free",
-          "displayName": "Dots Studio: Dots3-Note Preview (free)",
-          "contextWindow": 512000
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
@@ -659,7 +654,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-17",
+    "comparedWith": "2026-11-20",
     "added": [
       {
         "provider": "nvidia",
@@ -736,10 +731,6 @@
       {
         "provider": "openrouter",
         "id": "baidu/ernie-5.5-flash-preview:free"
-      },
-      {
-        "provider": "openrouter",
-        "id": "dots-studio/dots-3-note-preview:free"
       },
       {
         "provider": "openrouter",

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-11-20",
+  "audited_at": "2026-11-23",
   "providers": [
     {
       "id": "2d06tu",
@@ -76,10 +76,6 @@
         {
           "name": "baidu/ernie-5.5-flash-preview:free",
           "context_window": 1024000
-        },
-        {
-          "name": "dots-studio/dots-3-note-preview:free",
-          "context_window": 512000
         },
         {
           "name": "google/gemma-4-26b-a4b-it:free",
