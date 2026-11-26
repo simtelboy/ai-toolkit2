@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-11-23",
+  "audited_at": "2026-11-26",
   "providers": [
     {
       "id": "2d06tu",
@@ -10,7 +10,6 @@
       "register_url": "https://build.nvidia.com/explore/discover?modal=signin",
       "status": "ok",
       "models": [
-        "google/gemma-4-31b-it",
         "nvidia/ising-calibration-1.5-31b",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
         "nvidia/nemotron-3-ultra-550b-a55b"
@@ -202,7 +201,7 @@
       "base_url": "https://router.huggingface.co/v1",
       "api_type": "openai",
       "register_url": "https://huggingface.co/join",
-      "status": "ok",
+      "status": "error",
       "models": [
         {
           "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -218,12 +217,18 @@
       "register_url": "https://platform.sensenova.cn/",
       "status": "ok",
       "models": [
-        "deepseek-flash",
-        "deepseek-v4-flash",
-        "glm-5.3",
-        "kimi-k3",
-        "sensenova-6.8-flash",
-        "sensenova-6.8-flash-lite"
+        {
+          "name": "deepseek-v4-flash",
+          "context_window": 1048576
+        },
+        {
+          "name": "glm-5.2",
+          "context_window": 1048576
+        },
+        {
+          "name": "sensenova-6.7-flash-lite",
+          "context_window": 262144
+        }
       ]
     },
     {

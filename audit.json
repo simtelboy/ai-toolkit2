@@ -1,20 +1,15 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-23",
-  "generatedAt": "2026-11-23T03:02:01.543Z",
-  "totalModels": 106,
+  "date": "2026-11-26",
+  "generatedAt": "2026-11-26T04:19:18.734Z",
+  "totalModels": 102,
   "providers": [
     {
       "id": "nvidia",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "error": null,
       "models": [
-        {
-          "id": "google/gemma-4-31b-it",
-          "displayName": "google/gemma-4-31b-it",
-          "contextWindow": null
-        },
         {
           "id": "nvidia/ising-calibration-1.5-31b",
           "displayName": "nvidia/ising-calibration-1.5-31b",
@@ -302,9 +297,9 @@
     },
     {
       "id": "huggingface",
-      "status": "ok",
+      "status": "error",
       "count": 1,
-      "error": null,
+      "error": "huggingface list models returned 106 entries but none had a free backend",
       "models": [
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -316,38 +311,23 @@
     {
       "id": "sensenova",
       "status": "ok",
-      "count": 6,
+      "count": 3,
       "error": null,
       "models": [
         {
-          "id": "deepseek-flash",
-          "displayName": "deepseek-flash",
-          "contextWindow": null
-        },
-        {
           "id": "deepseek-v4-flash",
           "displayName": "deepseek-v4-flash",
-          "contextWindow": null
+          "contextWindow": 1048576
         },
         {
-          "id": "glm-5.3",
-          "displayName": "glm-5.3",
-          "contextWindow": null
+          "id": "glm-5.2",
+          "displayName": "glm-5.2",
+          "contextWindow": 1048576
         },
         {
-          "id": "kimi-k3",
-          "displayName": "kimi-k3",
-          "contextWindow": null
-        },
-        {
-          "id": "sensenova-6.8-flash",
-          "displayName": "sensenova-6.8-flash",
-          "contextWindow": null
-        },
-        {
-          "id": "sensenova-6.8-flash-lite",
-          "displayName": "sensenova-6.8-flash-lite",
-          "contextWindow": null
+          "id": "sensenova-6.7-flash-lite",
+          "displayName": "sensenova-6.7-flash-lite",
+          "contextWindow": 262144
         }
       ]
     },
@@ -654,12 +634,8 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-20",
+    "comparedWith": "2026-11-23",
     "added": [
-      {
-        "provider": "nvidia",
-        "id": "google/gemma-4-31b-it"
-      },
       {
         "provider": "nvidia",
         "id": "nvidia/ising-calibration-1.5-31b"
@@ -805,32 +781,16 @@
         "id": "glm-4.7-flash"
       },
       {
-        "provider": "huggingface",
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
-      },
-      {
-        "provider": "sensenova",
-        "id": "deepseek-flash"
-      },
-      {
         "provider": "sensenova",
         "id": "deepseek-v4-flash"
       },
       {
         "provider": "sensenova",
-        "id": "glm-5.3"
+        "id": "glm-5.2"
       },
       {
         "provider": "sensenova",
-        "id": "kimi-k3"
-      },
-      {
-        "provider": "sensenova",
-        "id": "sensenova-6.8-flash"
-      },
-      {
-        "provider": "sensenova",
-        "id": "sensenova-6.8-flash-lite"
+        "id": "sensenova-6.7-flash-lite"
       },
       {
         "provider": "cerebras",
