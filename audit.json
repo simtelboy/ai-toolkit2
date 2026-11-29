@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-26",
-  "generatedAt": "2026-11-26T04:19:18.734Z",
-  "totalModels": 102,
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:12:15.038Z",
+  "totalModels": 101,
   "providers": [
     {
       "id": "nvidia",
@@ -116,7 +116,7 @@
     {
       "id": "openrouter",
       "status": "ok",
-      "count": 12,
+      "count": 11,
       "error": null,
       "models": [
         {
@@ -133,11 +133,6 @@
           "id": "google/gemma-4-31b-it:free",
           "displayName": "Google: Gemma 4 31B (free)",
           "contextWindow": 262144
-        },
-        {
-          "id": "inclusionai/ling-3.2-flash:free",
-          "displayName": "inclusionAI: Ling 3.2 Flash (free)",
-          "contextWindow": 1048576
         },
         {
           "id": "liquid/lfm-3-1.7b:free",
@@ -218,7 +213,7 @@
       "id": "volcengine",
       "status": "error",
       "count": 7,
-      "error": "volcengine list models returned 55 entries but none matched the free whitelist",
+      "error": "volcengine list models returned 48 entries but none matched the free whitelist",
       "models": [
         {
           "id": "doubao-lite-1.6-flash-20250415",
@@ -634,7 +629,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-23",
+    "comparedWith": "2026-11-26",
     "added": [
       {
         "provider": "nvidia",
@@ -715,10 +710,6 @@
       {
         "provider": "openrouter",
         "id": "google/gemma-4-31b-it:free"
-      },
-      {
-        "provider": "openrouter",
-        "id": "inclusionai/ling-3.2-flash:free"
       },
       {
         "provider": "openrouter",

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-11-26",
+  "audited_at": "2026-11-29",
   "providers": [
     {
       "id": "2d06tu",
@@ -83,10 +83,6 @@
         {
           "name": "google/gemma-4-31b-it:free",
           "context_window": 262144
-        },
-        {
-          "name": "inclusionai/ling-3.2-flash:free",
-          "context_window": 1048576
         },
         {
           "name": "liquid/lfm-3-1.7b:free",
