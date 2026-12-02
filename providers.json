@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-11-29",
+  "audited_at": "2026-12-03",
   "providers": [
     {
       "id": "2d06tu",
@@ -109,12 +109,12 @@
           "context_window": 200000
         },
         {
-          "name": "particle-ai/particle-1:free",
-          "context_window": 1048576
-        },
-        {
           "name": "recursive/flint-v1.0:free",
           "context_window": 262144
+        },
+        {
+          "name": "scaledown/toolcall:free",
+          "context_window": 1000000
         }
       ]
     },
@@ -308,7 +308,8 @@
         "voxtral-small-2507",
         "voxtral-small-latest",
         "voxtral-small-transcribe-3",
-        "voxtral-small-transcribe-3-0"
+        "voxtral-small-transcribe-3-0",
+        "zai-glm-5-4"
       ]
     },
     {
