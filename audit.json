@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T17:47:44.708Z",
-  "totalModels": 102,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T03:47:08.208Z",
+  "totalModels": 103,
   "providers": [
     {
       "id": "nvidia",
@@ -116,9 +116,14 @@
     {
       "id": "openrouter",
       "status": "ok",
-      "count": 11,
+      "count": 13,
       "error": null,
       "models": [
+        {
+          "id": "~recursive/flint-latest:free",
+          "displayName": "Recursive: Flint Latest (free)",
+          "contextWindow": 262144
+        },
         {
           "id": "baidu/ernie-5.5-flash-preview:free",
           "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -165,8 +170,13 @@
           "contextWindow": 200000
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "displayName": "Recursive: Flint (free)",
+          "id": "particle-ai/particle-1:free",
+          "displayName": "Particle AI: Particle-1 (free)",
+          "contextWindow": 1048576
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "displayName": "Recursive: Flint 1.1 (free)",
           "contextWindow": 262144
         },
         {
@@ -294,7 +304,7 @@
       "id": "huggingface",
       "status": "error",
       "count": 1,
-      "error": "huggingface list models returned 104 entries but none had a free backend",
+      "error": "huggingface list models returned 99 entries but none had a free backend",
       "models": [
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -375,7 +385,7 @@
     {
       "id": "mistral",
       "status": "ok",
-      "count": 49,
+      "count": 48,
       "error": null,
       "models": [
         {
@@ -617,11 +627,6 @@
           "id": "voxtral-small-transcribe-3-0",
           "displayName": "voxtral-small-transcribe-3-0",
           "contextWindow": null
-        },
-        {
-          "id": "zai-glm-5-4",
-          "displayName": "zai-glm-5-4",
-          "contextWindow": null
         }
       ]
     },
@@ -634,7 +639,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-11-29",
+    "comparedWith": "2026-12-03",
     "added": [
       {
         "provider": "nvidia",
@@ -706,6 +711,10 @@
       },
       {
         "provider": "openrouter",
+        "id": "~recursive/flint-latest:free"
+      },
+      {
+        "provider": "openrouter",
         "id": "baidu/ernie-5.5-flash-preview:free"
       },
       {
@@ -742,7 +751,11 @@
       },
       {
         "provider": "openrouter",
-        "id": "recursive/flint-v1.0:free"
+        "id": "particle-ai/particle-1:free"
+      },
+      {
+        "provider": "openrouter",
+        "id": "recursive/flint-v1.1:free"
       },
       {
         "provider": "openrouter",
@@ -1003,10 +1016,6 @@
       {
         "provider": "mistral",
         "id": "voxtral-small-transcribe-3-0"
-      },
-      {
-        "provider": "mistral",
-        "id": "zai-glm-5-4"
       }
     ],
     "removed": []

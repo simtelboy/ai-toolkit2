@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-12-03",
+  "audited_at": "2026-12-05",
   "providers": [
     {
       "id": "2d06tu",
@@ -73,6 +73,10 @@
       "status": "ok",
       "models": [
         {
+          "name": "~recursive/flint-latest:free",
+          "context_window": 262144
+        },
+        {
           "name": "baidu/ernie-5.5-flash-preview:free",
           "context_window": 1024000
         },
@@ -109,7 +113,11 @@
           "context_window": 200000
         },
         {
-          "name": "recursive/flint-v1.0:free",
+          "name": "particle-ai/particle-1:free",
+          "context_window": 1048576
+        },
+        {
+          "name": "recursive/flint-v1.1:free",
           "context_window": 262144
         },
         {
@@ -308,8 +316,7 @@
         "voxtral-small-2507",
         "voxtral-small-latest",
         "voxtral-small-transcribe-3",
-        "voxtral-small-transcribe-3-0",
-        "zai-glm-5-4"
+        "voxtral-small-transcribe-3-0"
       ]
     },
     {
