@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T03:47:08.208Z",
-  "totalModels": 103,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:51:00.740Z",
+  "totalModels": 102,
   "providers": [
     {
       "id": "nvidia",
@@ -116,18 +116,13 @@
     {
       "id": "openrouter",
       "status": "ok",
-      "count": 13,
+      "count": 12,
       "error": null,
       "models": [
         {
           "id": "~recursive/flint-latest:free",
           "displayName": "Recursive: Flint Latest (free)",
           "contextWindow": 262144
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "displayName": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-          "contextWindow": 1024000
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
@@ -291,7 +286,7 @@
       "id": "cohere",
       "status": "error",
       "count": 1,
-      "error": "cohere list models returned 37 entries but none matched the free whitelist",
+      "error": "cohere list models returned 39 entries but none matched the free whitelist",
       "models": [
         {
           "id": "north-mini-code-1-0",
@@ -304,7 +299,7 @@
       "id": "huggingface",
       "status": "error",
       "count": 1,
-      "error": "huggingface list models returned 99 entries but none had a free backend",
+      "error": "huggingface list models returned 101 entries but none had a free backend",
       "models": [
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -639,7 +634,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-03",
+    "comparedWith": "2026-12-05",
     "added": [
       {
         "provider": "nvidia",
@@ -712,10 +707,6 @@
       {
         "provider": "openrouter",
         "id": "~recursive/flint-latest:free"
-      },
-      {
-        "provider": "openrouter",
-        "id": "baidu/ernie-5.5-flash-preview:free"
       },
       {
         "provider": "openrouter",

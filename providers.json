@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-12-05",
+  "audited_at": "2026-12-08",
   "providers": [
     {
       "id": "2d06tu",
@@ -75,10 +75,6 @@
         {
           "name": "~recursive/flint-latest:free",
           "context_window": 262144
-        },
-        {
-          "name": "baidu/ernie-5.5-flash-preview:free",
-          "context_window": 1024000
         },
         {
           "name": "google/gemma-4-26b-a4b-it:free",
