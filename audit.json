@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T07:51:00.740Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:45:02.481Z",
   "totalModels": 102,
   "providers": [
     {
@@ -140,6 +140,11 @@
           "contextWindow": 262144
         },
         {
+          "id": "meta/muse-ember-1.1:free",
+          "displayName": "Meta: Muse Ember 1.1 (free)",
+          "contextWindow": 1048576
+        },
+        {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "displayName": "NVIDIA: Nemotron 3 Nano Omni (free)",
           "contextWindow": 256000
@@ -165,11 +170,6 @@
           "contextWindow": 200000
         },
         {
-          "id": "particle-ai/particle-1:free",
-          "displayName": "Particle AI: Particle-1 (free)",
-          "contextWindow": 1048576
-        },
-        {
           "id": "recursive/flint-v1.1:free",
           "displayName": "Recursive: Flint 1.1 (free)",
           "contextWindow": 262144
@@ -183,9 +183,9 @@
     },
     {
       "id": "siliconflow",
-      "status": "ok",
+      "status": "error",
       "count": 5,
-      "error": null,
+      "error": "siliconflow list models failed: 401",
       "models": [
         {
           "id": "Qwen/Qwen2.5-7B-Instruct",
@@ -299,7 +299,7 @@
       "id": "huggingface",
       "status": "error",
       "count": 1,
-      "error": "huggingface list models returned 101 entries but none had a free backend",
+      "error": "huggingface list models returned 104 entries but none had a free backend",
       "models": [
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -634,7 +634,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-05",
+    "comparedWith": "2026-12-08",
     "added": [
       {
         "provider": "nvidia",
@@ -722,6 +722,10 @@
       },
       {
         "provider": "openrouter",
+        "id": "meta/muse-ember-1.1:free"
+      },
+      {
+        "provider": "openrouter",
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       },
       {
@@ -742,35 +746,11 @@
       },
       {
         "provider": "openrouter",
-        "id": "particle-ai/particle-1:free"
-      },
-      {
-        "provider": "openrouter",
         "id": "recursive/flint-v1.1:free"
       },
       {
         "provider": "openrouter",
         "id": "scaledown/toolcall:free"
-      },
-      {
-        "provider": "siliconflow",
-        "id": "Qwen/Qwen2.5-7B-Instruct"
-      },
-      {
-        "provider": "siliconflow",
-        "id": "Qwen/Qwen3-8B"
-      },
-      {
-        "provider": "siliconflow",
-        "id": "tencent/Hunyuan-MT-7B"
-      },
-      {
-        "provider": "siliconflow",
-        "id": "THUDM/GLM-4-9B-0414"
-      },
-      {
-        "provider": "siliconflow",
-        "id": "THUDM/GLM-Z1-9B-0414"
       },
       {
         "provider": "zhipu",
