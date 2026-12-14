@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-12-11",
+  "audited_at": "2026-12-14",
   "providers": [
     {
       "id": "2d06tu",
@@ -77,6 +77,10 @@
           "context_window": 262144
         },
         {
+          "name": "~z-ai/glm-latest:free",
+          "context_window": 1048576
+        },
+        {
           "name": "google/gemma-4-26b-a4b-it:free",
           "context_window": 262144
         },
@@ -119,6 +123,10 @@
         {
           "name": "scaledown/toolcall:free",
           "context_window": 1000000
+        },
+        {
+          "name": "z-ai/glm-5.3:free",
+          "context_window": 1048576
         }
       ]
     },
@@ -240,6 +248,7 @@
       "status": "ok",
       "models": [
         "gpt-oss-120b",
+        "inkling-2-small",
         "qwen-3.8-27b"
       ]
     },

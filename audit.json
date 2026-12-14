@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:45:02.481Z",
-  "totalModels": 102,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:10:27.466Z",
+  "totalModels": 105,
   "providers": [
     {
       "id": "nvidia",
@@ -116,13 +116,18 @@
     {
       "id": "openrouter",
       "status": "ok",
-      "count": 12,
+      "count": 14,
       "error": null,
       "models": [
         {
           "id": "~recursive/flint-latest:free",
           "displayName": "Recursive: Flint Latest (free)",
           "contextWindow": 262144
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "displayName": "Z.ai: GLM Latest (free)",
+          "contextWindow": 1048576
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
@@ -178,6 +183,11 @@
           "id": "scaledown/toolcall:free",
           "displayName": "ScaleDown: Toolcall (free)",
           "contextWindow": 1000000
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "displayName": "Z.ai: GLM 5.3 (free)",
+          "contextWindow": 1048576
         }
       ]
     },
@@ -218,7 +228,7 @@
       "id": "volcengine",
       "status": "error",
       "count": 7,
-      "error": "volcengine list models returned 50 entries but none matched the free whitelist",
+      "error": "volcengine list models returned 49 entries but none matched the free whitelist",
       "models": [
         {
           "id": "doubao-lite-1.6-flash-20250415",
@@ -334,12 +344,17 @@
     {
       "id": "cerebras",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": null,
       "models": [
         {
           "id": "gpt-oss-120b",
           "displayName": "gpt-oss-120b",
+          "contextWindow": null
+        },
+        {
+          "id": "inkling-2-small",
+          "displayName": "inkling-2-small",
           "contextWindow": null
         },
         {
@@ -634,7 +649,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-08",
+    "comparedWith": "2026-12-11",
     "added": [
       {
         "provider": "nvidia",
@@ -710,6 +725,10 @@
       },
       {
         "provider": "openrouter",
+        "id": "~z-ai/glm-latest:free"
+      },
+      {
+        "provider": "openrouter",
         "id": "google/gemma-4-26b-a4b-it:free"
       },
       {
@@ -753,6 +772,10 @@
         "id": "scaledown/toolcall:free"
       },
       {
+        "provider": "openrouter",
+        "id": "z-ai/glm-5.3:free"
+      },
+      {
         "provider": "zhipu",
         "id": "glm-4-flash"
       },
@@ -775,6 +798,10 @@
       {
         "provider": "cerebras",
         "id": "gpt-oss-120b"
+      },
+      {
+        "provider": "cerebras",
+        "id": "inkling-2-small"
       },
       {
         "provider": "cerebras",
