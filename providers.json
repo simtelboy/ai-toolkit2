@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-12-14",
+  "audited_at": "2026-12-17",
   "providers": [
     {
       "id": "2d06tu",
@@ -93,10 +93,6 @@
           "context_window": 262144
         },
         {
-          "name": "meta/muse-ember-1.1:free",
-          "context_window": 1048576
-        },
-        {
           "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "context_window": 256000
         },
@@ -119,6 +115,10 @@
         {
           "name": "recursive/flint-v1.1:free",
           "context_window": 262144
+        },
+        {
+          "name": "scaledown/toolcall-fast:free",
+          "context_window": 100000
         },
         {
           "name": "scaledown/toolcall:free",
