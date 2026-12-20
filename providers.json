@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-12-17",
+  "audited_at": "2026-12-20",
   "providers": [
     {
       "id": "2d06tu",
@@ -111,6 +111,10 @@
         {
           "name": "openrouter/free",
           "context_window": 200000
+        },
+        {
+          "name": "prime-intellect/intellect-4:free",
+          "context_window": 1048576
         },
         {
           "name": "recursive/flint-v1.1:free",

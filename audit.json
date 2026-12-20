@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T02:44:49.756Z",
-  "totalModels": 105,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T01:23:34.551Z",
+  "totalModels": 106,
   "providers": [
     {
       "id": "nvidia",
@@ -116,7 +116,7 @@
     {
       "id": "openrouter",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": null,
       "models": [
         {
@@ -168,6 +168,11 @@
           "id": "openrouter/free",
           "displayName": "Free Models Router",
           "contextWindow": 200000
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "displayName": "Prime Intellect: INTELLECT-4 (free)",
+          "contextWindow": 1048576
         },
         {
           "id": "recursive/flint-v1.1:free",
@@ -228,7 +233,7 @@
       "id": "volcengine",
       "status": "error",
       "count": 7,
-      "error": "volcengine list models returned 53 entries but none matched the free whitelist",
+      "error": "volcengine list models returned 55 entries but none matched the free whitelist",
       "models": [
         {
           "id": "doubao-lite-1.6-flash-20250415",
@@ -309,7 +314,7 @@
       "id": "huggingface",
       "status": "error",
       "count": 1,
-      "error": "huggingface list models returned 107 entries but none had a free backend",
+      "error": "huggingface list models returned 108 entries but none had a free backend",
       "models": [
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -649,7 +654,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-14",
+    "comparedWith": "2026-12-17",
     "added": [
       {
         "provider": "nvidia",
@@ -758,6 +763,10 @@
       {
         "provider": "openrouter",
         "id": "openrouter/free"
+      },
+      {
+        "provider": "openrouter",
+        "id": "prime-intellect/intellect-4:free"
       },
       {
         "provider": "openrouter",
