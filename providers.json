@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "audited_at": "2026-12-20",
+  "audited_at": "2026-12-23",
   "providers": [
     {
       "id": "2d06tu",
@@ -113,16 +113,16 @@
           "context_window": 200000
         },
         {
+          "name": "particle-ai/particle-1:free",
+          "context_window": 1048576
+        },
+        {
           "name": "prime-intellect/intellect-4:free",
           "context_window": 1048576
         },
         {
           "name": "recursive/flint-v1.1:free",
           "context_window": 262144
-        },
-        {
-          "name": "scaledown/toolcall-fast:free",
-          "context_window": 100000
         },
         {
           "name": "scaledown/toolcall:free",
@@ -315,17 +315,21 @@
         "voxtral-mini-realtime-latest",
         "voxtral-mini-transcribe-3",
         "voxtral-mini-transcribe-3-0",
+        "voxtral-mini-transcribe-3-1",
         "voxtral-mini-transcribe-realtime-2602",
         "voxtral-mini-transcribe-realtime-3",
         "voxtral-mini-transcribe-realtime-3-0",
+        "voxtral-mini-transcribe-realtime-3-1",
         "voxtral-mini-tts-2603",
         "voxtral-mini-tts-3",
         "voxtral-mini-tts-3-0",
+        "voxtral-mini-tts-3-1",
         "voxtral-mini-tts-latest",
         "voxtral-small-2507",
         "voxtral-small-latest",
         "voxtral-small-transcribe-3",
-        "voxtral-small-transcribe-3-0"
+        "voxtral-small-transcribe-3-0",
+        "voxtral-small-transcribe-3-1"
       ]
     },
     {
