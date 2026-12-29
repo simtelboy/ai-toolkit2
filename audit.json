@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T02:35:38.259Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:23:17.709Z",
   "totalModels": 110,
   "providers": [
     {
@@ -314,7 +314,7 @@
       "id": "huggingface",
       "status": "error",
       "count": 1,
-      "error": "huggingface list models returned 107 entries but none had a free backend",
+      "error": "huggingface list models returned 108 entries but none had a free backend",
       "models": [
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -674,7 +674,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-23",
+    "comparedWith": "2026-12-26",
     "added": [
       {
         "provider": "nvidia",
