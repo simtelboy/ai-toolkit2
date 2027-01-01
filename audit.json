@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:23:17.709Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T03:09:07.718Z",
   "totalModels": 110,
   "providers": [
     {
@@ -233,7 +233,7 @@
       "id": "volcengine",
       "status": "error",
       "count": 7,
-      "error": "volcengine list models returned 55 entries but none matched the free whitelist",
+      "error": "fetch failed",
       "models": [
         {
           "id": "doubao-lite-1.6-flash-20250415",
@@ -314,7 +314,7 @@
       "id": "huggingface",
       "status": "error",
       "count": 1,
-      "error": "huggingface list models returned 108 entries but none had a free backend",
+      "error": "huggingface list models returned 107 entries but none had a free backend",
       "models": [
         {
           "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -674,7 +674,7 @@
     }
   ],
   "changes": {
-    "comparedWith": "2026-12-26",
+    "comparedWith": "2026-12-29",
     "added": [
       {
         "provider": "nvidia",
